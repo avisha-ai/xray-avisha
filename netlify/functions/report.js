@@ -13,7 +13,7 @@ const MAX_TOKENS = 3500;
 
 // Requests must come from the X-Ray page itself (live site or a Netlify deploy preview).
 // TODO: pin the preview pattern to this site's Netlify name once the first deploy preview shows it.
-const ALLOWED_ORIGIN = /^https:\/\/(xray\.avisha\.ai|deploy-preview-\d+--[a-z0-9-]+\.netlify\.app)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
+const ALLOWED_ORIGIN = /^https:\/\/(xray\.avisha\.ai|deploy-preview-\d+--sparkling-tulumba-452d8d\.netlify\.app)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 
 // The only choices the page offers (step 2 task and tool checkboxes).
 const TASKS = new Set([
